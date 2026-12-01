@@ -35,32 +35,6 @@ Through my postgraduate studies and research involvement, I am developing skills
 - Marine biological data collection and analysis
 - Scientific reporting and communication
 
-## Research Experience and Projects
-
-### Humpback Whale Migration Analysis
-
-An investigation of seasonal and spatial patterns in humpback whale sightings along eastern Australia using publicly available Happywhale occurrence records.
-
-The project applies R-based data processing, descriptive statistics and spatial mapping to examine seasonal changes in reported sighting locations.
-
-[View project repository](https://github.com/kylahkalb/MB5370-Whale-Migration)
-
-### Marine Genomics
-
-Bioinformatics analysis of a nanopore metagenomic dataset associated with Black Band Disease in corals.
-
-The project involves metagenomic assembly, binning and functional analysis to investigate microbial communities associated with coral disease.
-
-### Global Spatial Analysis
-
-Geospatial analysis of marine environments using Google Earth Engine, including remote sensing applications and coral reef habitat datasets.
-
-### R for Marine Science
-
-A collection of workshop exercises demonstrating data manipulation, ecological analysis, visualisation and reproducible programming workflows in R.
-
-[View R for Marine Science repository](https://github.com/kylahkalb/MB5370_R-4-Marine-Science)
-
 ## Research Interests
 
 - Conservation and biodiversity
